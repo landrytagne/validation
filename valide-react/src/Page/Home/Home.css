@@ -1,0 +1,62 @@
+.explorer{ 
+    padding: 40px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin: 0 auto;
+    margin-top: 3rem;
+    width: 70%;
+    height: 800px;
+    border-radius: 50px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    background-image: url("src/assets/images/Image collée (5).png");
+}
+.gauche{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.entete h1{
+    font-size: 3.5rem;
+    font-weight: 600;
+    color: #F2F2F2;
+}
+.entete h1 span{
+    color: rgb(74, 74, 248);
+}
+.entete p{
+    font-size: 1rem;
+    line-height: 2rem;
+    color: #d4d1d1;
+}
+.fin{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 4rem;
+    gap: 2rem;
+}
+.droite{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.products{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 1rem;
+    margin-top: 4rem;
+    width: 100%;
+}

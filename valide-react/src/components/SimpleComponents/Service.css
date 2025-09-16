@@ -1,0 +1,55 @@
+.services-content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 2rem;
+    margin-top: 5em;
+}
+.first-service-content{
+    background: url("src/assets/images/Image collée (11).png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    padding: 80px;
+    color: white;
+    border-radius: 50px;
+}
+.first-service-content p{
+    font-size: 1rem;
+    line-height: 2rem;
+    color: #fffcfc;
+    margin-top: 1rem;
+}
+.first-service-content h1{
+    font-size: 3rem;
+    font-weight: bold;
+}
+.export{
+    margin-top: 2rem;
+}
+.second-service-content{
+    background: url("src/assets/images/Image collée (12).png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    padding: 80px;
+    color: white;
+    border-radius: 50px;
+}
+.second-service-content p{
+    font-size: 1rem;
+    line-height: 2rem;
+    color: #fffcfc;
+    margin-top: 1rem;
+}
+.second-service-content h1{
+    font-size: 3rem;
+    font-weight: bold;
+}

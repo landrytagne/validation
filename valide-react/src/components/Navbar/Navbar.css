@@ -1,0 +1,146 @@
+/* Structure de base */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  font-size: 0.8rem;
+  top: 0;
+  z-index: 100;
+}
+
+/* Logo */
+.nav-logo img {
+  height: 40px;
+  transition: transform 0.3s ease;
+}
+
+.nav-logo img:hover {
+  transform: scale(1.05);
+}
+
+/* Liens de navigation */
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #333;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #0066cc;
+  background-color: rgba(0, 102, 204, 0.05);
+}
+
+.nav-link.active {
+  color: #0066cc;
+  font-weight: 600;
+  border-bottom: 2px solid #0066cc;
+  background-color: rgba(0, 102, 204, 0.05);
+  transform: scale(1.1);
+}
+
+/* Actions (recherche, like, panier) */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+/* Barre de recherche */
+.search-form {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-form input {
+  padding: 0.5rem 1rem 0.5rem 2.5rem;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  outline: none;
+  transition: all 0.3s ease;
+  width: 200px;
+}
+
+.search-form input:focus {
+  border-color: #0066cc;
+  box-shadow: 0 0 0 2px rgba(0, 102, 204, 0.2);
+  transform: scale(1.1);
+}
+
+.search-button {
+  position: absolute;
+  left: 10px;
+  background: none;
+  border: none;
+  color: #777;
+  cursor: pointer;
+}
+
+/* Bouton Like */
+.like-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  color: #000000;
+  font-size: 1.2rem;
+  background-color: rgb(238, 232, 232);
+  padding: 15px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.like-button:hover {
+  color: #0066cc;
+  transform: scale(1.1);
+}
+
+/* Panier */
+.cart-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  color: #000000;
+  font-size: 1.2rem;
+  cursor: pointer;
+  background-color: rgb(238, 232, 232);
+  padding: 15px;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+}
+
+.cart-container:hover {
+  color: #0066cc;
+  transform: scale(1.1);
+}
+
+.cart-badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background-color: #c74a55;
+  color: white;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.7rem;
+  font-weight: bold;
+}

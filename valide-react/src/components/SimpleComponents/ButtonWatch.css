@@ -1,0 +1,30 @@
+.button-watch-container{
+    margin-top: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+.button-watch-container span{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    background-color: white;
+    color: rgb(74, 74, 248);
+    border-radius: 50%;
+    font-size: 2rem;
+    transition: background-color 0.5s ease, color 0.3s ease;
+    cursor: pointer;
+}
+.button-watch-container span:hover{
+    background-color: rgb(71, 71, 255);
+    color: white;
+}
+.button-watch{
+    font-size: 1rem;
+    transition: color 0.3s ease;
+    color: rgb(91, 91, 255);
+}
+.button-watch:hover{
+    color: white;
+}

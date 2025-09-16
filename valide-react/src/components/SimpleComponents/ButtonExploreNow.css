@@ -1,0 +1,61 @@
+.animated-button {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    padding: 12px 25px;
+    gap: 1.5rem;
+    background-color: #3B82F6;
+    color: white;
+    border-radius: 50rem;
+    overflow: hidden;
+    transition: all 0.5s ease;
+  }
+  .animated-button span{
+    font-size: 1rem;
+    font-weight: bold;
+  }
+  
+  .animated-button:hover {
+    background-color: white;
+    color: #1E40AF;
+  }
+  
+  .icon-container {
+    margin-left: 0.5rem;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #2563EB;
+    border-radius: 100%;
+    transition: all 0.3s ease;
+  }
+  
+  .animated-button:hover .icon-container {
+    background-color: #1E40AF;
+    transform: translateX(8px);
+  }
+  
+  .icon {
+    transition: transform 0.3s ease;
+  }
+  
+  .animated-button:hover .icon {
+    color: white;
+  } 
+  
+  .animated-button::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 0;
+    height: 100%;
+    background: white;
+    opacity: 0.2;
+    transition: width 0.3s ease;
+  }
+  
+  .animated-button:hover::before {
+    width: 100%;
+  }
